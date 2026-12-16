@@ -1,10 +1,7 @@
-# 202x.pyconuk.org
-PyCon UK 202x website
+# 2027.pyconuk.org
+PyCon UK 2027 website
 
-If you're starting with this base, you'll need to update the dates, etc in the `_config.yml` to reflect those for the current year.
-You probably only need to care about the stuff that is called con_<something>.
-You'll also need to put appropriate links everywhere you find "There will be a link".
-Also, don't forget to update the 'Schedule' link in the header when the schedule is available.
+The site currently publishes a save-the-date landing page (`src/index.html`) and a 404 page. The inherited 2025 pages and posts are kept in source but excluded from the build in `_config.yml`. Review and update them before removing their exclusions.
 
 ## Building Locally
 ### Installing Jekyll

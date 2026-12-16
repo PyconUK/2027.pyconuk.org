@@ -1,5 +1,7 @@
-<div class="pyconuk">
+<div class="pyconuk{% if include.decorative %} landing-art{% endif %}"{% if include.decorative %} aria-hidden="true"{% endif %}>
+  {% unless include.decorative %}
   <div class="thankyou">{{ site.con_start }}&ndash;{{ site.con_finish }} {{ site.con_year }}</div>
+  {% endunless %}
   <div class="circle">
     <div class="python blue slueth right">
       <div class="deerstalker"></div>

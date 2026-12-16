@@ -17,9 +17,9 @@
 plugins:
   - jekyll-redirect-from
 
-title: "PyCon UK 2025"
+title: "PyCon UK 2027"
 
-# Flags for when things™ happen
+# Legacy feature flags (for the unpublished 2025 pages).
 cfp_open: true
 cfp_closed: true
 fin_aid_open: false
@@ -34,17 +34,19 @@ show_django_girls: true
 django_girls_applications_open: true
 
 # When changing the year, please change it in the title, above. We can't use vars in vars.
-con_year: 2025
-con_startDate: "2025-09-19"
-con_start: Friday 19th September
-con_endDate: "2025-09-22"
-con_finish: Monday 22nd September
+con_year: 2027
+con_startDate: "2027-09-24"
+con_start: Friday 24th September
+con_endDate: "2027-09-27"
+con_finish: Monday 27th September
+
+# Legacy programme details (for the unpublished 2025 pages).
 con_financial_assistance_deadline: "17:00 (Europe/London) on Friday, 11th July"
 cfp_end: Sunday 11th May 2025
 django_girls_date: Saturday 20th September
 young_coders_date: Saturday 20th September
 
-con_location: Contact Theatre, Manchester
+con_location: Manchester
 con_director: Becky Smith
 
 con_vat_number: GB431251341
@@ -53,12 +55,42 @@ con_company: UKPA Trading Ltd. (a company registered in England and Wales <a hre
 ukpa: The UK&nbsp;Python Association (a charity registered in England and Wales <a href="https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5101629?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_organisationNumber=5101629">no.&nbsp;1173471</a>)
 
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://2025.pyconuk.org" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://2027.pyconuk.org" # the base hostname & protocol for your site, e.g. http://example.com
 
 # Build settings
 source: src
 destination: _site
 markdown: kramdown
+
+# Keep the inherited content for when the 2027 pages are ready, but do not publish it.
+exclude:
+  - _posts
+  - attendee-portal.md
+  - blog.html
+  - call-for-proposals
+  - call-for-proposals.md
+  - code-of-conduct
+  - code-of-conduct.md
+  - contact.md
+  - django-girls.md
+  - downloads
+  - faq.md
+  - financial-aid-form.md
+  - financial-assistance.md
+  - food.md
+  - health.md
+  - inclusion.md
+  - information-for-sponsors.md
+  - invoicing.md
+  - local-info.md
+  - schedule.md
+  - session-chairing.md
+  - sponsors.md
+  - sponsorship.md
+  - sprints.md
+  - tickets
+  - tickets.md
+  - venue.md
 
 sass:
   style: "compact"

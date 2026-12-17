@@ -38,22 +38,24 @@
 
     <p>{{ site.con_location }}<br/>{{ site.con_start }} to {{ site.con_finish }}</p>
 
+    <!-- Only link to pages that _config.yml publishes. -->
+    {% assign published = site.pages | map: "url" %}
     <div id="aside_links">
       <ul class="dot_list">
         <li><a href="/">Home</a></li>
-        {% if site.show_sponsors == true %}<li><a href="/sponsors/">Sponsors</a></li>{% else %}<!-- Did you know: Slange is Danish for snake? -->{% endif %}
-        {% if site.cfp_closed %}<!-- Sssibiliant sssnakes ssshould ssseek to ssspeak next year! -->{% elsif site.cfp_open == true %}<li><a href="/call-for-proposals/">Call for proposals</a></li>{% else %}<!-- snakes_disappear_when_tickets_are_here -->{% endif %}
-        {% if site.show_django_girls == true %}<li><a href="/django-girls/">Django Girls</a></li>{% else %}<!-- Maybe a link to something cool will appear here soon? -->{% endif %}
-        <li><a href="/code-of-conduct/">Code of Conduct</a></li>
-        <li><a href="/inclusion/">Inclusion</a></li>
-        <li><a href="/schedule/">Schedule</a></li>
-        <li><a href="/sprints/">Sprints</a></li>
-        <li><a href="/venue/">Venue</a></li>
-        <li><a href="/local-info/">Local Info</a></li>
-        <li><a href="/faq/">FAQ</a></li>
-        <li><a href="/blog">Blog</a></li>
-        <li><a href="/health/">Public Health Policy</a></li>
-        <li><a href="/contact/">Contact Us</a></li>
+        {% if site.show_sponsors == true and published contains "/sponsors/" %}<li><a href="/sponsors/">Sponsors</a></li>{% else %}<!-- Did you know: Slange is Danish for snake? -->{% endif %}
+        {% if site.cfp_closed %}<!-- Sssibiliant sssnakes ssshould ssseek to ssspeak next year! -->{% elsif site.cfp_open == true and published contains "/call-for-proposals/" %}<li><a href="/call-for-proposals/">Call for proposals</a></li>{% else %}<!-- snakes_disappear_when_tickets_are_here -->{% endif %}
+        {% if site.show_django_girls == true and published contains "/django-girls/" %}<li><a href="/django-girls/">Django Girls</a></li>{% else %}<!-- Maybe a link to something cool will appear here soon? -->{% endif %}
+        {% if published contains "/code-of-conduct/" %}<li><a href="/code-of-conduct/">Code of Conduct</a></li>{% endif %}
+        {% if published contains "/inclusion/" %}<li><a href="/inclusion/">Inclusion</a></li>{% endif %}
+        {% if published contains "/schedule/" %}<li><a href="/schedule/">Schedule</a></li>{% endif %}
+        {% if published contains "/sprints/" %}<li><a href="/sprints/">Sprints</a></li>{% endif %}
+        {% if published contains "/venue/" %}<li><a href="/venue/">Venue</a></li>{% endif %}
+        {% if published contains "/local-info/" %}<li><a href="/local-info/">Local Info</a></li>{% endif %}
+        {% if published contains "/faq/" %}<li><a href="/faq/">FAQ</a></li>{% endif %}
+        {% if published contains "/blog.html" %}<li><a href="/blog">Blog</a></li>{% endif %}
+        {% if published contains "/health/" %}<li><a href="/health/">Public Health Policy</a></li>{% endif %}
+        {% if published contains "/contact/" %}<li><a href="/contact/">Contact Us</a></li>{% endif %}
       </ul>
     </div>
   </div>

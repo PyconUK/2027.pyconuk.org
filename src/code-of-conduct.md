@@ -3,7 +3,7 @@ layout: default
 title: Code of Conduct
 ---
 
-We want all attendees to have an enjoyable experience At PyCon UK. All attendees - delegates, speakers, volunteers, sponsors, exhibitors and organisers - are expected to abide by this Code of Conduct. If necessary, the organisers will act to enforce it.
+We want all attendees to have an enjoyable experience at PyCon UK. All attendees - delegates, speakers, volunteers, sponsors, exhibitors and organisers - are expected to abide by this Code of Conduct. If necessary, the organisers will act to enforce it.
 
 **All attendees are expected to show respect and courtesy to others throughout the conference and at all conference events.**
 This includes social and fringe events, whether officially sponsored by PyCon UK or not.
